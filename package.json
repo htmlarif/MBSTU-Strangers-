@@ -1,0 +1,1 @@
+{"name":"mbstu-strangers","version":"1.0.0","private":true,"description":"Anonymous campus-inspired text chat","scripts":{"start":"node server.js","test":"node --test"},"engines":{"node":">=20"}}
